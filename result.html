@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>Result – Moudubi Government High School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <div class="logo-area">
+        <img src="images/logo-moudubi.png" alt="Moudubi Government High School Logo" />
+        <div class="logo-text">
+          <span class="lang lang-en">Moudubi Government High School</span>
+          <span class="lang lang-bn">মৌডুবি সরকারি মাধ্যমিক বিদ্যালয়</span>
+          <span class="lang lang-en">Moudubi, Rangabali, Patuakhali</span>
+          <span class="lang lang-bn">মৌডুবি, রাঙাবালী, পটুয়াখালী</span>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html#home">
+            <span class="lang lang-en">Home</span>
+            <span class="lang lang-bn">হোম</span></a></li>
+          <li><a href="index.html#about">
+            <span class="lang lang-en">About</span>
+            <span class="lang lang-bn">পরিচিতি</span></a></li>
+          <li><a href="notice.html">
+            <span class="lang lang-en">Notice</span>
+            <span class="lang lang-bn">নোটিশ</span></a></li>
+          <li><a href="teachers.html">
+            <span class="lang lang-en">Teachers</span>
+            <span class="lang lang-bn">শিক্ষকবৃন্দ</span></a></li>
+          <li><a href="result.html" class="active">
+            <span class="lang lang-en">Result</span>
+            <span class="lang lang-bn">রেজাল্ট</span></a></li>
+          <li><a href="index.html#contact">
+            <span class="lang lang-en">Contact</span>
+            <span class="lang lang-bn">যোগাযোগ</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn" data-set-lang="en">EN</button>
+        <button class="lang-btn" data-set-lang="bn">বাংলা</button>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>
+        <span class="lang lang-en">Student Result Search</span>
+        <span class="lang lang-bn">শিক্ষার্থীর রেজাল্ট অনুসন্ধান</span>
+      </h2>
+      <p class="section-subtitle lang lang-en">
+        Guardians can check exam results using Class, Year and Roll (demo data now).
+      </p>
+      <p class="section-subtitle lang lang-bn">
+        অভিভাবকরা শ্রেণি, বছর ও রোল দিয়ে পরীক্ষার ফলাফল দেখতে পারবেন (এখন ডেমো ডেটা দেওয়া আছে)।
+      </p>
+
+      <div class="card result-card">
+        <!-- FORM -->
+        <div>
+          <form id="resultForm">
+            <div class="form-group">
+              <label class="lang lang-en" for="resultYear">Exam Year</label>
+              <label class="lang lang-bn" for="resultYear">পরীক্ষার বছর</label>
+              <select id="resultYear" required>
+                <option value="">Select Year</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="lang lang-en" for="resultClass">Class</label>
+              <label class="lang lang-bn" for="resultClass">শ্রেণি</label>
+              <select id="resultClass" required>
+                <option value="">Select Class</option>
+                <option value="Ten">Class X</option>
+                <option value="Nine">Class IX</option>
+                <option value="Eight">Class VIII</option>
+                <option value="Seven">Class VII</option>
+                <option value="Six">Class VI</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="lang lang-en" for="resultRoll">Roll Number</label>
+              <label class="lang lang-bn" for="resultRoll">রোল নম্বর</label>
+              <input type="number" id="resultRoll" placeholder="e.g. 5" required />
+            </div>
+            <button type="submit" class="btn-primary">
+              <span class="lang lang-en">Search Result</span>
+              <span class="lang lang-bn">রেজাল্ট দেখুন</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="result-output" id="resultOutput">
+          <p class="lang lang-en">Fill the form and click “Search Result”.</p>
+          <p class="lang lang-bn">ফর্ম পূরণ করে “রেজাল্ট দেখুন” বাটনে ক্লিক করুন।</p>
+          <p style="font-size:0.78rem; color:#777;">
+            <span class="lang lang-en">
+              These are demo results. You can edit the data inside <code>script.js</code>.
+            </span>
+            <span class="lang lang-bn">
+              এখানে ডেমো রেজাল্ট দেওয়া আছে। <code>script.js</code> ফাইলের মধ্যে ডেটা পরিবর্তন করতে পারবেন।
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="yearSpan"></span> Moudubi Government High School.</div>
+      <div>Developed by Imran Sikder</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

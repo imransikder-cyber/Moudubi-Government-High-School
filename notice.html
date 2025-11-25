@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>Notice Board – Moudubi Government High School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER (same as index) -->
+  <header>
+    <div class="container nav">
+      <div class="logo-area">
+        <img src="images/logo-moudubi.png" alt="Moudubi Government High School Logo" />
+        <div class="logo-text">
+          <span class="lang lang-en">Moudubi Government High School</span>
+          <span class="lang lang-bn">মৌডুবি সরকারি মাধ্যমিক বিদ্যালয়</span>
+          <span class="lang lang-en">Moudubi, Rangabali, Patuakhali</span>
+          <span class="lang lang-bn">মৌডুবি, রাঙাবালী, পটুয়াখালী</span>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html#home">
+            <span class="lang lang-en">Home</span>
+            <span class="lang lang-bn">হোম</span></a></li>
+          <li><a href="index.html#about">
+            <span class="lang lang-en">About</span>
+            <span class="lang lang-bn">পরিচিতি</span></a></li>
+          <li><a href="notice.html" class="active">
+            <span class="lang lang-en">Notice</span>
+            <span class="lang lang-bn">নোটিশ</span></a></li>
+          <li><a href="teachers.html">
+            <span class="lang lang-en">Teachers</span>
+            <span class="lang lang-bn">শিক্ষকবৃন্দ</span></a></li>
+          <li><a href="result.html">
+            <span class="lang lang-en">Result</span>
+            <span class="lang lang-bn">রেজাল্ট</span></a></li>
+          <li><a href="index.html#contact">
+            <span class="lang lang-en">Contact</span>
+            <span class="lang lang-bn">যোগাযোগ</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn" data-set-lang="en">EN</button>
+        <button class="lang-btn" data-set-lang="bn">বাংলা</button>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>
+        <span class="lang lang-en">Notice Board</span>
+        <span class="lang lang-bn">নোটিশ বোর্ড</span>
+      </h2>
+      <p class="section-subtitle lang lang-en">
+        Official notices of Moudubi Government High School. PDF files are downloadable.
+      </p>
+      <p class="section-subtitle lang lang-bn">
+        মৌডুবি সরকারি মাধ্যমিক বিদ্যালয়ের সরকারি নোটিশসমূহ। সংযুক্ত পিডিএফ ফাইল ডাউনলোড করা যাবে।
+      </p>
+
+      <div class="card" style="overflow-x:auto;">
+        <table class="notice-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Date</th>
+              <th>Type</th>
+              <th>Title</th>
+              <th>PDF</th>
+            </tr>
+          </thead>
+          <tbody id="noticeTableBody">
+            <!-- Filled by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <br />
+
+      <!-- Routine download button -->
+      <div class="card">
+        <h3>
+          <span class="lang lang-en">Download Examination Routine</span>
+          <span class="lang lang-bn">পরীক্ষার রুটিন ডাউনলোড</span>
+        </h3>
+        <p class="lang lang-en" style="font-size:0.86rem;">
+          Click the button below to download the latest Half-Yearly / Annual examination routine (PDF).
+        </p>
+        <p class="lang lang-bn" style="font-size:0.86rem;">
+          সাম্প্রতিক মধ্যবর্তী / বার্ষিক পরীক্ষার রুটিন (পিডিএফ) ডাউনলোড করতে নিচের বাটনে ক্লিক করুন।
+        </p>
+        <br />
+        <a href="files/routine-2025.pdf" class="btn-primary" download>
+          <span class="lang lang-en">Download Routine (PDF)</span>
+          <span class="lang lang-bn">রুটিন ডাউনলোড (পিডিএফ)</span>
+        </a>
+      </div>
+
+      <br />
+
+      <!-- GOOGLE DRIVE VIEWER EXAMPLE -->
+      <div class="card">
+        <h3>
+          <span class="lang lang-en">Notice PDF Viewer (Google Drive Example)</span>
+          <span class="lang lang-bn">নোটিশ পিডিএফ ভিউয়ার (গুগল ড্রাইভ)</span>
+        </h3>
+        <p class="lang lang-en" style="font-size:0.86rem;">
+          If you upload notice PDFs to Google Drive, copy the file ID and replace
+          <code>FILE_ID_HERE</code> in the iframe link below.
+        </p>
+        <p class="lang lang-bn" style="font-size:0.86rem;">
+          আপনি যদি গুগল ড্রাইভে নোটিশ পিডিএফ আপলোড করেন, তবে ফাইল আইডি কপি করে নিচের আইফ্রেম লিংকে
+          <code>FILE_ID_HERE</code> অংশের জায়গায় বসিয়ে দিন।
+        </p>
+
+        <div style="margin-top:0.7rem;">
+          <iframe
+            src="https://drive.google.com/file/d/FILE_ID_HERE/preview"
+            width="100%"
+            height="340"
+            style="border:0;border-radius:10px;background:#f5f7fa;"
+            allow="autoplay"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="yearSpan"></span> Moudubi Government High School.</div>
+      <div>Developed by Imran Sikder</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
